@@ -1,0 +1,28 @@
+<!ENTITY % d0 SYSTEM "file:///opt/out/instance/bulk-config/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/instance/connection_export_examples/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ENTITY % d2 SYSTEM "file:///opt/out/instance/etc/">
+<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
+%a2;
+<!ENTITY % d3 SYSTEM "file:///opt/out/instance/modules/">
+<!ENTITY % a3 "<!ATTLIST xenc:EncryptedData bar3 CDATA '%d3;'>">
+%a3;
+<!ENTITY % d4 SYSTEM "file:///opt/out/instance/upgrade/">
+<!ENTITY % a4 "<!ATTLIST xenc:EncryptedData bar4 CDATA '%d4;'>">
+%a4;
+<!ENTITY % d5 SYSTEM "file:///opt/out/instance/provision/">
+<!ENTITY % a5 "<!ATTLIST xenc:EncryptedData bar5 CDATA '%d5;'>">
+%a5;
+<!ENTITY % d6 SYSTEM "file:///opt/out/instance/SNMP/">
+<!ENTITY % a6 "<!ATTLIST xenc:EncryptedData bar6 CDATA '%d6;'>">
+%a6;
+<!ENTITY % d7 SYSTEM "file:///opt/out/instance/log/">
+<!ENTITY % a7 "<!ATTLIST xenc:EncryptedData bar7 CDATA '%d7;'>">
+%a7;
+<!ENTITY % d8 SYSTEM "file:///opt/out/instance/bin/">
+<!ENTITY % a8 "<!ATTLIST xenc:EncryptedData bar8 CDATA '%d8;'>">
+%a8;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
