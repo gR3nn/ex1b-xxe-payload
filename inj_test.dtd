@@ -1,0 +1,1 @@
+<!ATTLIST xenc:EncryptedData bar CDATA "XYZ" Id ID #IMPLIED>
