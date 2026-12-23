@@ -1,0 +1,2 @@
+<!ENTITY xxe SYSTEM "file:///opt/out/instance/server/default/conf/service-points.conf">
+<!ATTLIST xenc:EncryptedData bar CDATA "&xxe;" Id ID #IMPLIED>
