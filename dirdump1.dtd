@@ -1,0 +1,6 @@
+<!ENTITY % l0 SYSTEM "file:///opt/out/instance/server/default/data/">
+<!ENTITY % l1 SYSTEM "file:///opt/out/instance/server/default/conf/template/">
+<!ENTITY % l2 SYSTEM "file:///opt/out/instance/server/default/data/adapter-config/">
+<!ENTITY % l3 SYSTEM "file:///opt/out/instance/server/default/data/connections/0/">
+<!ENTITY % eval "<!ENTITY info '==DIR0:/opt/out/instance/server/default/data/==\n%l0;\n==DIR1:/opt/out/instance/server/default/conf/template/==\n%l1;\n==DIR2:/opt/out/instance/server/default/data/adapter-config/==\n%l2;\n==DIR3:/opt/out/instance/server/default/data/connections/0/==\n%l3;'>">
+%eval;
