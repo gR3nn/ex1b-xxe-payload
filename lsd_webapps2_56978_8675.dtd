@@ -1,0 +1,25 @@
+<!ENTITY % d0 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-pf-runtime.war-_-any-12525869963274240140.dir/webapp/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-pf-scim.war-_pf-scim-any-12524324535185319985.dir/webapp/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ENTITY % d2 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-pf-ws.war-_pf-ws-any-3515866552094267074.dir/webapp/">
+<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
+%a2;
+<!ENTITY % d3 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-pingid-web.war-_pingid-web-any-9798077591616110264.dir/webapp/">
+<!ENTITY % a3 "<!ATTLIST xenc:EncryptedData bar3 CDATA '%d3;'>">
+%a3;
+<!ENTITY % d4 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-provisioner-runtime.war-_provisioner-runtime-any-2871170322145291994.dir/webapp/">
+<!ENTITY % a4 "<!ATTLIST xenc:EncryptedData bar4 CDATA '%d4;'>">
+%a4;
+<!ENTITY % d5 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9999-pf-admin-api.war-_pf-admin-api-any-15162826214955589957.dir/webapp/">
+<!ENTITY % a5 "<!ATTLIST xenc:EncryptedData bar5 CDATA '%d5;'>">
+%a5;
+<!ENTITY % d6 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9999-pf-mgmt-ws.war-_pf-mgmt-ws-any-13388075835231252135.dir/webapp/">
+<!ENTITY % a6 "<!ATTLIST xenc:EncryptedData bar6 CDATA '%d6;'>">
+%a6;
+<!ENTITY % d7 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9999-pingfederate.war-_pingfederate-any-1452974306488710275.dir/webapp/">
+<!ENTITY % a7 "<!ATTLIST xenc:EncryptedData bar7 CDATA '%d7;'>">
+%a7;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
