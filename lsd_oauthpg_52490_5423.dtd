@@ -1,0 +1,7 @@
+<!ENTITY % d0 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-OAuthPlayground.war-_OAuthPlayground-any-11723615347480554548.dir/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/instance/work/jetty-0.0.0.0-9031-OAuthPlayground.war-_OAuthPlayground-any-11723615347480554548.dir/webapp/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
