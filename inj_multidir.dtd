@@ -11,5 +11,5 @@
 <!ENTITY % d10 SYSTEM "file:///opt/out/instance/server/default/conf/provisioner/">
 <!ENTITY % d11 SYSTEM "file:///opt/out/instance/server/default/conf/radius/">
 <!ENTITY % d12 SYSTEM "file:///opt/out/instance/server/default/conf/template/">
-<!ENTITY %% att "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;' bar1 CDATA '%d1;' bar2 CDATA '%d2;' bar3 CDATA '%d3;' bar4 CDATA '%d4;' bar5 CDATA '%d5;' bar6 CDATA '%d6;' bar7 CDATA '%d7;' bar8 CDATA '%d8;' bar9 CDATA '%d9;' bar10 CDATA '%d10;' bar11 CDATA '%d11;' bar12 CDATA '%d12;' Id ID #IMPLIED>">
+<!ENTITY % att "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;' bar1 CDATA '%d1;' bar2 CDATA '%d2;' bar3 CDATA '%d3;' bar4 CDATA '%d4;' bar5 CDATA '%d5;' bar6 CDATA '%d6;' bar7 CDATA '%d7;' bar8 CDATA '%d8;' bar9 CDATA '%d9;' bar10 CDATA '%d10;' bar11 CDATA '%d11;' bar12 CDATA '%d12;' Id ID #IMPLIED>">
 %att;
