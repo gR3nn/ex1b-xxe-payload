@@ -1,4 +1,4 @@
-<!ENTITY % d0 SYSTEM "file:///opt/out/instance/server/default/data/password-credential-validators/">
+<!ENTITY % d0 SYSTEM "file:///opt/out/instance/server/default/data/adapter-config/">
 <!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
 %a0;
 <!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
