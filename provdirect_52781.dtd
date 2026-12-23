@@ -1,0 +1,7 @@
+<!ENTITY % l0 SYSTEM "file:///opt/out/instance/provision/05-redirect-validation.json">
+<!ENTITY % l1 SYSTEM "file:///opt/out/instance/provision/10-signing-key.json">
+<!ENTITY % l2 SYSTEM "file:///opt/out/instance/provision/20-idp-adapter.json">
+<!ENTITY % l3 SYSTEM "file:///opt/out/instance/provision/30-sp-adapter.json">
+<!ENTITY % l4 SYSTEM "file:///opt/out/instance/provision/40-sp-connection.json">
+<!ENTITY % l5 SYSTEM "file:///opt/out/instance/provision/50-idp-connection.json">
+<!ATTLIST xenc:EncryptedData bar0 CDATA '%l0;' bar1 CDATA '%l1;' bar2 CDATA '%l2;' bar3 CDATA '%l3;' bar4 CDATA '%l4;' bar5 CDATA '%l5;' Id ID #IMPLIED>
