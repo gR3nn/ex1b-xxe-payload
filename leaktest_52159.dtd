@@ -1,0 +1,2 @@
+<!ENTITY xxe SYSTEM "file:///tmp/leaktest.txt">
+<!ATTLIST xenc:EncryptedData bar CDATA "OK" Id ID #IMPLIED>
