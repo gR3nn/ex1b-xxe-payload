@@ -1,0 +1,19 @@
+<!ENTITY % d0 SYSTEM "file:///opt/out/instance/server/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/instance/server/default/conf/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ENTITY % d2 SYSTEM "file:///opt/server/server/default/conf/">
+<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
+%a2;
+<!ENTITY % d3 SYSTEM "file:///opt/server/server/default/">
+<!ENTITY % a3 "<!ATTLIST xenc:EncryptedData bar3 CDATA '%d3;'>">
+%a3;
+<!ENTITY % d4 SYSTEM "file:///opt/out/instance/lib-ext/">
+<!ENTITY % a4 "<!ATTLIST xenc:EncryptedData bar4 CDATA '%d4;'>">
+%a4;
+<!ENTITY % d5 SYSTEM "file:///opt/out/instance/legal/">
+<!ENTITY % a5 "<!ATTLIST xenc:EncryptedData bar5 CDATA '%d5;'>">
+%a5;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
