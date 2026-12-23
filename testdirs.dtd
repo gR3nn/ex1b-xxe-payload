@@ -1,46 +1,4 @@
 <!ENTITY % d0 SYSTEM "file:///opt/out/instance/server/default/data/">
 <!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
 %a0;
-<!ENTITY % d1 SYSTEM "file:///opt/out/instance/server/default/data/adapter-config/">
-<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
-%a1;
-<!ENTITY % d2 SYSTEM "file:///opt/out/instance/server/default/data/config-store/">
-<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
-%a2;
-<!ENTITY % d3 SYSTEM "file:///opt/out/instance/server/default/data/connection-deployer/">
-<!ENTITY % a3 "<!ATTLIST xenc:EncryptedData bar3 CDATA '%d3;'>">
-%a3;
-<!ENTITY % d4 SYSTEM "file:///opt/out/instance/server/default/data/connections/">
-<!ENTITY % a4 "<!ATTLIST xenc:EncryptedData bar4 CDATA '%d4;'>">
-%a4;
-<!ENTITY % d5 SYSTEM "file:///opt/out/instance/server/default/data/connections/0/">
-<!ENTITY % a5 "<!ATTLIST xenc:EncryptedData bar5 CDATA '%d5;'>">
-%a5;
-<!ENTITY % d6 SYSTEM "file:///opt/out/instance/server/default/data/drop-in-deployer/">
-<!ENTITY % a6 "<!ATTLIST xenc:EncryptedData bar6 CDATA '%d6;'>">
-%a6;
-<!ENTITY % d7 SYSTEM "file:///opt/out/instance/server/default/data/hypersonic/">
-<!ENTITY % a7 "<!ATTLIST xenc:EncryptedData bar7 CDATA '%d7;'>">
-%a7;
-<!ENTITY % d8 SYSTEM "file:///opt/out/instance/server/default/data/index/">
-<!ENTITY % a8 "<!ATTLIST xenc:EncryptedData bar8 CDATA '%d8;'>">
-%a8;
-<!ENTITY % d9 SYSTEM "file:///opt/out/instance/server/default/data/instance/">
-<!ENTITY % a9 "<!ATTLIST xenc:EncryptedData bar9 CDATA '%d9;'>">
-%a9;
-<!ENTITY % d10 SYSTEM "file:///opt/out/instance/server/default/data/local/">
-<!ENTITY % a10 "<!ATTLIST xenc:EncryptedData bar10 CDATA '%d10;'>">
-%a10;
-<!ENTITY % d11 SYSTEM "file:///opt/out/instance/server/default/data/module/">
-<!ENTITY % a11 "<!ATTLIST xenc:EncryptedData bar11 CDATA '%d11;'>">
-%a11;
-<!ENTITY % d12 SYSTEM "file:///opt/out/instance/server/default/data/oauth-clients/">
-<!ENTITY % a12 "<!ATTLIST xenc:EncryptedData bar12 CDATA '%d12;'>">
-%a12;
-<!ENTITY % d13 SYSTEM "file:///opt/out/instance/server/default/data/oauth-clients/0/">
-<!ENTITY % a13 "<!ATTLIST xenc:EncryptedData bar13 CDATA '%d13;'>">
-%a13;
-<!ENTITY % d14 SYSTEM "file:///opt/out/instance/server/default/data/password-credential-validators/">
-<!ENTITY % a14 "<!ATTLIST xenc:EncryptedData bar14 CDATA '%d14;'>">
-%a14;
 <!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
