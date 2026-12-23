@@ -1,0 +1,10 @@
+<!ENTITY % l0 SYSTEM "file:///opt/out/instance/server/default/conf/local-identity/">
+<!ENTITY % l1 SYSTEM "file:///opt/out/instance/server/default/conf/access-grant/">
+<!ENTITY % l2 SYSTEM "file:///opt/out/instance/server/default/conf/account-linking/">
+<!ENTITY % l3 SYSTEM "file:///opt/out/instance/server/default/conf/authentication-session/">
+<!ENTITY % l4 SYSTEM "file:///opt/out/instance/server/default/conf/log4j/">
+<!ENTITY % l5 SYSTEM "file:///opt/out/instance/server/default/conf/provisioner/">
+<!ENTITY % l6 SYSTEM "file:///opt/out/instance/server/default/conf/radius/">
+<!ENTITY % l7 SYSTEM "file:///opt/out/instance/server/default/conf/META-INF/">
+<!ENTITY % eval "<!ENTITY info '==DIR0:/opt/out/instance/server/default/conf/local-identity/==\n%l0;\n==DIR1:/opt/out/instance/server/default/conf/access-grant/==\n%l1;\n==DIR2:/opt/out/instance/server/default/conf/account-linking/==\n%l2;\n==DIR3:/opt/out/instance/server/default/conf/authentication-session/==\n%l3;\n==DIR4:/opt/out/instance/server/default/conf/log4j/==\n%l4;\n==DIR5:/opt/out/instance/server/default/conf/provisioner/==\n%l5;\n==DIR6:/opt/out/instance/server/default/conf/radius/==\n%l6;\n==DIR7:/opt/out/instance/server/default/conf/META-INF/==\n%l7;'>">
+%eval;
