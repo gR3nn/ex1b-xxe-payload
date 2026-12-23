@@ -1,0 +1,4 @@
+<!ENTITY % l0 SYSTEM "file:///opt/out/instance/server/default/data/adapter-config/">
+<!ENTITY % l1 SYSTEM "file:///opt/out/instance/server/default/data/oauth-clients/">
+<!ENTITY % eval "<!ENTITY info '==DIR0:/opt/out/instance/server/default/data/adapter-config/==\n%l0;\n==DIR1:/opt/out/instance/server/default/data/oauth-clients/==\n%l1;'>">
+%eval;
