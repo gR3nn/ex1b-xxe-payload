@@ -1,0 +1,25 @@
+<!ENTITY % d0 SYSTEM "file:///opt/out/container-state/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/container-state/instance/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ENTITY % d2 SYSTEM "file:///opt/staging/instance/server/default/">
+<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
+%a2;
+<!ENTITY % d3 SYSTEM "file:///opt/in/instance/server/default/">
+<!ENTITY % a3 "<!ATTLIST xenc:EncryptedData bar3 CDATA '%d3;'>">
+%a3;
+<!ENTITY % d4 SYSTEM "file:///opt/staging/hooks/">
+<!ENTITY % a4 "<!ATTLIST xenc:EncryptedData bar4 CDATA '%d4;'>">
+%a4;
+<!ENTITY % d5 SYSTEM "file:///opt/in/hooks/">
+<!ENTITY % a5 "<!ATTLIST xenc:EncryptedData bar5 CDATA '%d5;'>">
+%a5;
+<!ENTITY % d6 SYSTEM "file:///opt/in/instance/bin/">
+<!ENTITY % a6 "<!ATTLIST xenc:EncryptedData bar6 CDATA '%d6;'>">
+%a6;
+<!ENTITY % d7 SYSTEM "file:///opt/staging/instance/bin/">
+<!ENTITY % a7 "<!ATTLIST xenc:EncryptedData bar7 CDATA '%d7;'>">
+%a7;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
