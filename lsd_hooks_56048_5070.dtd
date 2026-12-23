@@ -1,0 +1,10 @@
+<!ENTITY % d0 SYSTEM "file:///opt/staging/hooks/">
+<!ENTITY % a0 "<!ATTLIST xenc:EncryptedData bar0 CDATA '%d0;'>">
+%a0;
+<!ENTITY % d1 SYSTEM "file:///opt/out/container-state/20261222230131UTC/">
+<!ENTITY % a1 "<!ATTLIST xenc:EncryptedData bar1 CDATA '%d1;'>">
+%a1;
+<!ENTITY % d2 SYSTEM "file:///opt/out/instance/log/">
+<!ENTITY % a2 "<!ATTLIST xenc:EncryptedData bar2 CDATA '%d2;'>">
+%a2;
+<!ATTLIST xenc:EncryptedData Id ID #IMPLIED>
